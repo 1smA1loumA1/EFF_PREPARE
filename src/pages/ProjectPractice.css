@@ -1,0 +1,313 @@
+.project-page {
+  max-width: 1400px;
+}
+
+.project-overview {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  margin-bottom: 32px;
+}
+
+.project-info {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+
+.project-info h2 {
+  margin-bottom: 12px;
+  color: var(--primary);
+}
+
+.project-info > p {
+  margin-bottom: 24px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.project-features h3 {
+  margin-bottom: 12px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.project-features ul {
+  list-style: none;
+  padding: 0;
+}
+
+.project-features li {
+  padding: 8px 0;
+  color: var(--text-secondary);
+  line-height: 1.6;
+}
+
+.project-progress-card {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.project-progress-card h3 {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+}
+
+.progress-circle-container {
+  position: relative;
+  width: 180px;
+  height: 180px;
+}
+
+.progress-circle {
+  width: 100%;
+  height: 100%;
+}
+
+.progress-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+}
+
+.progress-value {
+  display: block;
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: var(--primary);
+  line-height: 1;
+}
+
+.progress-label {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 4px;
+}
+
+.project-layout {
+  display: grid;
+  grid-template-columns: 350px 1fr;
+  gap: 24px;
+}
+
+.steps-sidebar {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  max-height: calc(100vh - 200px);
+  overflow-y: auto;
+}
+
+.steps-sidebar h3 {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: var(--text-secondary);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.step-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.step-item:hover {
+  background-color: var(--bg-secondary);
+  border-color: var(--primary);
+}
+
+.step-item.selected {
+  background-color: var(--accent-bg, #eff6ff);
+  border-color: var(--primary);
+}
+
+.step-item.completed {
+  background-color: #f0fdf4;
+  border-color: var(--success);
+}
+
+.step-number {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: var(--primary);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.9rem;
+  flex-shrink: 0;
+}
+
+.step-item.completed .step-number {
+  background-color: var(--success);
+}
+
+.step-content {
+  flex: 1;
+}
+
+.step-title {
+  font-weight: 500;
+  color: var(--text-primary);
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.step-module {
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border-radius: 4px;
+}
+
+.step-check {
+  color: var(--success);
+  font-size: 1.5rem;
+  font-weight: 700;
+}
+
+.step-detail {
+  background: var(--bg-primary);
+  border-radius: 12px;
+  padding: 32px;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+  min-height: 600px;
+}
+
+.step-detail-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--border);
+}
+
+.step-detail-header h2 {
+  margin-bottom: 8px;
+}
+
+.step-description {
+  color: var(--text-secondary);
+  font-size: 1.05rem;
+}
+
+.step-instructions {
+  margin-bottom: 32px;
+}
+
+.step-instructions h3 {
+  margin-bottom: 16px;
+  font-size: 1.1rem;
+}
+
+.instructions-content {
+  background-color: var(--bg-secondary);
+  padding: 20px;
+  border-radius: 8px;
+  border-left: 4px solid var(--primary);
+}
+
+.instructions-content p {
+  margin-bottom: 8px;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.instructions-content p:last-child {
+  margin-bottom: 0;
+}
+
+.step-code-section {
+  margin-bottom: 32px;
+}
+
+.code-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 16px;
+}
+
+.code-header h3 {
+  margin: 0;
+  font-size: 1.1rem;
+}
+
+.code-block {
+  background-color: #1e293b;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.code-block pre {
+  margin: 0;
+  padding: 20px;
+  overflow-x: auto;
+}
+
+.code-block code {
+  color: #e2e8f0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.step-actions {
+  display: flex;
+  justify-content: flex-end;
+  padding-top: 24px;
+  border-top: 2px solid var(--border);
+}
+
+.completed-indicator {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background-color: #f0fdf4;
+  border: 2px solid var(--success);
+  border-radius: 8px;
+  color: var(--success);
+  font-weight: 600;
+}
+
+.check-icon {
+  font-size: 1.5rem;
+}
+
+@media (max-width: 1024px) {
+  .project-overview {
+    grid-template-columns: 1fr;
+  }
+
+  .project-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .steps-sidebar {
+    max-height: none;
+  }
+}
