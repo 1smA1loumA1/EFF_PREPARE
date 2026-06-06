@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import { weakTopicsStorage } from '../utils/storage';
+import { weakTopicsStorage } from '../utils/storage.ts';
 import { lessons } from '../data/lessons';
 import { exercises } from '../data/exercises';
 import './WeakTopics.css';

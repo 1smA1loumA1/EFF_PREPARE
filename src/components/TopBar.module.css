@@ -1,0 +1,92 @@
+.topBar {
+  display: flex;
+  alignItems: center;
+  justifyContent: space-between;
+  padding: 20px 32px;
+  background-color: var(--bg-card);
+  border-bottom: 1px solid var(--border);
+  position: sticky;
+  top: 0;
+  zIndex: 50;
+}
+
+.searchSection {
+  flex: 1;
+  maxWidth: 500px;
+}
+
+.searchWrapper {
+  position: relative;
+  display: flex;
+  alignItems: center;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 16px;
+  color: var(--text-muted);
+  pointerEvents: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 10px 16px 10px 44px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: all 0.2s ease;
+}
+
+.actions {
+  display: flex;
+  alignItems: center;
+  gap: 16px;
+}
+
+.streakBadge {
+  display: flex;
+  alignItems: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: rgba(245, 196, 81, 0.1);
+  border: 1px solid rgba(245, 196, 81, 0.2);
+  border-radius: 8px;
+}
+
+.streakText {
+  color: var(--gold);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.iconButton {
+  width: 40px;
+  height: 40px;
+  border-radius: 8px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  display: flex;
+  alignItems: center;
+  justifyContent: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.profileButton {
+  display: flex;
+  alignItems: center;
+  gap: 8px;
+  padding: 8px 16px;
+  background-color: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  color: var(--text-primary);
+  font-weight: 500;
+  font-size: 0.9rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}

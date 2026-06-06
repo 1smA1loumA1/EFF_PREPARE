@@ -1,6 +1,35 @@
-# EFF DDOWFS / Web Full Stack Exam Preparation Platform
+# EFF DDOWFS / Web Full Stack Exam Preparation Platform 🚀
 
-A comprehensive, professional study platform for preparing for the EFF (Web Full Stack) exam. This application helps beginners master SQL/MySQL, Laravel, React, and MongoDB through structured lessons, practice exercises, exam simulations, and a full-stack project guide.
+A **premium, modern, production-quality** study platform for preparing for the EFF (Web Full Stack) exam. This application helps beginners master SQL/MySQL, Laravel, React, and MongoDB through structured lessons, video tutorials, practice exercises, exam simulations, and a full-stack project guide.
+
+## ✨ Premium Features
+
+### 🎨 Modern Dark UI
+- Professional dark theme design system
+- Glassmorphism effects and glow halos
+- Smooth animations and transitions
+- Premium SaaS dashboard aesthetic
+- Fully responsive (desktop, tablet, mobile)
+
+### 🎥 Video Learning System
+- 10 curated video courses
+- YouTube embed integration
+- Progress tracking
+- Continue watching feature
+- Category-based filtering
+
+### 🎯 3D Visual Experience
+- Animated 3D hero section
+- Interactive sphere with distortion effects
+- Lightweight and performant
+- Built with Three.js and React Three Fiber
+
+### 📊 Advanced Dashboard
+- Real-time progress tracking
+- Study streak counter
+- Module-based progress visualization
+- Quick action cards
+- Stats overview with trends
 
 ## 🚀 Features
 
@@ -68,12 +97,32 @@ Each lesson includes:
 
 ## 🛠️ Technologies Used
 
-- **React 19** - Frontend framework
-- **React Router DOM** - Navigation
-- **Vite** - Build tool and dev server
+- **React 19** - Latest React version with modern hooks
+- **React Router DOM** - Client-side routing
+- **Vite 8** - Lightning-fast build tool
+- **Three.js** - 3D graphics library
+- **@react-three/fiber** - React renderer for Three.js
+- **@react-three/drei** - Useful helpers for Three.js
+- **Lucide React** - Beautiful icon library
 - **LocalStorage** - Progress persistence
-- **React Markdown** - Lesson content rendering
-- **CSS3** - Styling with CSS variables
+- **CSS3** - Modern styling with CSS variables
+
+## 🎨 Design System
+
+### Color Palette
+- Background: `#0a0d14` (primary), `#161c2c` (card), `#1d2436` (elevated)
+- Primary: `#4f8ef7` (blue with glow effects)
+- Accent: `#f5c451` (gold)
+- Text: `#f3f6ff` (primary), `#9aa4bf` (secondary)
+- Module Colors: SQL (blue), Laravel (red), React (cyan), MongoDB (green)
+
+### Components
+- Premium sidebar navigation with active states
+- Top bar with search and streak indicator
+- 3D animated hero section
+- Video modal with YouTube embed
+- Progress visualization components
+- Glassmorphism card effects
 
 ## 📦 Installation
 

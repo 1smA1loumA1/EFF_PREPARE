@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { exercises } from '../data/exercises';
-import { exerciseStorage, streakStorage } from '../utils/storage';
+import { exerciseStorage, streakStorage } from '../utils/storage.ts';
 import './Exercises.css';
 
 function Exercises() {

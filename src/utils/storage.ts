@@ -12,7 +12,7 @@ const STORAGE_KEYS = {
 
 // Generic storage functions
 export const storage = {
-  get: (key) => {
+  get: <T>(key: string): T | null => {
     try {
       const item = localStorage.getItem(key);
       return item ? JSON.parse(item) : null;
@@ -22,7 +22,7 @@ export const storage = {
     }
   },
 
-  set: (key, value) => {
+  set: <T>(key: string, value: T): void => {
     try {
       localStorage.setItem(key, JSON.stringify(value));
     } catch (error) {
@@ -30,7 +30,7 @@ export const storage = {
     }
   },
 
-  remove: (key) => {
+  remove: (key: string): void => {
     try {
       localStorage.removeItem(key);
     } catch (error) {
@@ -38,7 +38,7 @@ export const storage = {
     }
   },
 
-  clear: () => {
+  clear: (): void => {
     try {
       Object.values(STORAGE_KEYS).forEach(key => {
         localStorage.removeItem(key);

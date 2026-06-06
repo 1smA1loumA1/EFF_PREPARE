@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { projectSteps } from '../data/projectGuide';
-import { projectStorage } from '../utils/storage';
+import { projectStorage } from '../utils/storage.ts';
 import './ProjectPractice.css';
 
 function ProjectPractice() {

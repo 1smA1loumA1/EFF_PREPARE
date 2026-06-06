@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { examQuestions } from '../data/examQuestions';
-import { examStorage, weakTopicsStorage } from '../utils/storage';
+import { examStorage, weakTopicsStorage } from '../utils/storage.ts';
 import './ExamSimulation.css';
 
 function ExamSimulation() {
