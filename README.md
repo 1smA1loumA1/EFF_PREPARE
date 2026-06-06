@@ -1,6 +1,15 @@
-# EFF DDOWFS / Web Full Stack Exam Preparation Platform 🚀
+# 🎓 EFF Full Stack Exam Preparation Platform
 
-A **premium, modern, production-quality** study platform for preparing for the EFF (Web Full Stack) exam. This application helps beginners master SQL/MySQL, Laravel, React, and MongoDB through structured lessons, video tutorials, practice exercises, exam simulations, and a full-stack project guide.
+> **Your complete preparation platform for the EFF Web Development Full Stack certification exam**
+
+[![React](https://img.shields.io/badge/React-19-61dafb?style=for-the-badge&logo=react)](https://reactjs.org/)
+[![TypeScript](https://img.shields.io/badge/TypeScript-5.6-blue?style=for-the-badge&logo=typescript)](https://www.typescriptlang.org/)
+[![Vite](https://img.shields.io/badge/Vite-6.0-646cff?style=for-the-badge&logo=vite)](https://vitejs.dev/)
+
+## 🎯 **Exam Date: June 22, 2026**
+## 📅 **20-Day Intensive Study Plan** (June 2-21, 2026)
+
+A **premium, modern, production-quality** study platform for preparing for the EFF (Web Full Stack) exam. This application helps you master SQL/MySQL, Laravel, React, and MongoDB through structured lessons, video tutorials, practice exercises, exam simulations, and a full-stack project guide.
 
 ## ✨ Premium Features
 
@@ -39,12 +48,21 @@ A **premium, modern, production-quality** study platform for preparing for the E
 - Four main study modules: SQL/MySQL, Laravel, React, MongoDB
 - Quick action cards for easy navigation
 
-### 📅 30-Day Study Plan
-- Structured 30-day preparation schedule
-- Daily tasks with estimated time
+### 🌐 Bilingual Support (NEW!)
+- **English & Arabic** - Complete UI translation
+- **RTL Support** for Arabic text direction
+- Language switcher in top bar (🌐 icon)
+- All UI and content translated (code examples remain in English)
+- Seamless language switching
+
+### 📅 20-Day Intensive Study Plan (UPDATED!)
+- Structured 20-day preparation schedule (June 2-21)
+- **Personalized for June 22, 2026 exam**
+- Daily tasks with 3-6 hours of focused study
 - Module-based filtering
 - Progress tracking with completion checkboxes
-- Covers all exam topics systematically
+- **Reset Progress** feature to start fresh
+- Covers all exam topics systematically in 3 weeks
 
 ### 📚 Lessons (25 Total)
 - **SQL/MySQL** (7 lessons): Database basics, CRUD, joins, GROUP BY, subqueries, views, procedures
@@ -98,14 +116,14 @@ Each lesson includes:
 ## 🛠️ Technologies Used
 
 - **React 19** - Latest React version with modern hooks
-- **React Router DOM** - Client-side routing
+- **TypeScript 5.6** - Type-safe development
 - **Vite 8** - Lightning-fast build tool
 - **Three.js** - 3D graphics library
 - **@react-three/fiber** - React renderer for Three.js
 - **@react-three/drei** - Useful helpers for Three.js
 - **Lucide React** - Beautiful icon library
 - **LocalStorage** - Progress persistence
-- **CSS3** - Modern styling with CSS variables
+- **CSS Modules** - Scoped styling
 
 ## 🎨 Design System
 
